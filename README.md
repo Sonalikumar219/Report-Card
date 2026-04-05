@@ -1,5 +1,18 @@
 # Report-Card
 An Excel-based system that automatically generates student report cards using formulas and predefined grading logic, reducing manual work and errors.
+
+
+
+https://github.com/user-attachments/assets/016e30a1-a12d-438d-96e8-76c6c4abdcac
+
+
+
+
+
+
+
+
+A
 ✨ Features
 
 Automatic calculation of total marks and percentage
